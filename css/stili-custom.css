@@ -1,0 +1,20 @@
+.red_carpet {
+    background-color:red;
+    padding: 10px;
+    color: white;
+    font-weight: bold ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3rem;
+    text-align: center;
+}
+
+p {
+    color: fuchsia;
+}
+
+div#pippo {
+    background-color: lightblue;
+    color: yellow;
+}
+
+div#pippo p { color: red; }
